@@ -1,0 +1,137 @@
+{
+  "totalUsers": 200948,
+  "totalMovies": 87585,
+  "totalRatings": 32000204,
+  "sampleMovies": 10000,
+  "top10MostRated": [
+    {
+      "title": "Shawshank Redemption, The (1994)",
+      "genres": "Crime|Drama",
+      "avgRating": 4.4,
+      "ratingCount": 102929
+    },
+    {
+      "title": "Forrest Gump (1994)",
+      "genres": "Comedy|Drama|Romance|War",
+      "avgRating": 4.05,
+      "ratingCount": 100296
+    },
+    {
+      "title": "Pulp Fiction (1994)",
+      "genres": "Comedy|Crime|Drama|Thriller",
+      "avgRating": 4.2,
+      "ratingCount": 98409
+    },
+    {
+      "title": "Matrix, The (1999)",
+      "genres": "Action|Sci-Fi|Thriller",
+      "avgRating": 4.16,
+      "ratingCount": 93808
+    },
+    {
+      "title": "Silence of the Lambs, The (1991)",
+      "genres": "Crime|Horror|Thriller",
+      "avgRating": 4.15,
+      "ratingCount": 90330
+    },
+    {
+      "title": "Star Wars: Episode IV - A New Hope (1977)",
+      "genres": "Action|Adventure|Sci-Fi",
+      "avgRating": 4.1,
+      "ratingCount": 85010
+    },
+    {
+      "title": "Fight Club (1999)",
+      "genres": "Action|Crime|Drama|Thriller",
+      "avgRating": 4.23,
+      "ratingCount": 77332
+    },
+    {
+      "title": "Jurassic Park (1993)",
+      "genres": "Action|Adventure|Sci-Fi|Thriller",
+      "avgRating": 3.7,
+      "ratingCount": 75233
+    },
+    {
+      "title": "Schindler's List (1993)",
+      "genres": "Drama|War",
+      "avgRating": 4.24,
+      "ratingCount": 73849
+    },
+    {
+      "title": "Lord of the Rings: The Fellowship of the Ring, The (2001)",
+      "genres": "Adventure|Fantasy",
+      "avgRating": 4.09,
+      "ratingCount": 73122
+    }
+  ],
+  "top10HighestAvg": [
+    {
+      "title": "Planet Earth II (2016)",
+      "genres": "Documentary",
+      "avgRating": 4.45,
+      "ratingCount": 1956
+    },
+    {
+      "title": "Planet Earth (2006)",
+      "genres": "Documentary",
+      "avgRating": 4.44,
+      "ratingCount": 2948
+    },
+    {
+      "title": "Band of Brothers (2001)",
+      "genres": "Action|Drama|War",
+      "avgRating": 4.43,
+      "ratingCount": 2811
+    },
+    {
+      "title": "Shawshank Redemption, The (1994)",
+      "genres": "Crime|Drama",
+      "avgRating": 4.4,
+      "ratingCount": 102929
+    },
+    {
+      "title": "Godfather, The (1972)",
+      "genres": "Crime|Drama",
+      "avgRating": 4.32,
+      "ratingCount": 66440
+    },
+    {
+      "title": "Parasite (2019)",
+      "genres": "Comedy|Drama",
+      "avgRating": 4.31,
+      "ratingCount": 11670
+    },
+    {
+      "title": "Blue Planet II (2017)",
+      "genres": "Documentary",
+      "avgRating": 4.3,
+      "ratingCount": 1163
+    },
+    {
+      "title": "Twin Peaks (1989)",
+      "genres": "Drama|Mystery",
+      "avgRating": 4.3,
+      "ratingCount": 1140
+    },
+    {
+      "title": "12 Angry Men (1957)",
+      "genres": "Drama",
+      "avgRating": 4.27,
+      "ratingCount": 21863
+    },
+    {
+      "title": "Usual Suspects, The (1995)",
+      "genres": "Crime|Mystery|Thriller",
+      "avgRating": 4.27,
+      "ratingCount": 67750
+    }
+  ],
+  "cleaningSteps": [
+    "Türü olmayan filmler çıkarıldı ('(no genres listed)')",
+    "10'dan az puanlama alan filmler kaldırıldı",
+    "En çok puanlanan 10.000 film örnek olarak seçildi",
+    "movies.csv ve ratings.csv, movieId üzerinden birleştirildi",
+    "Ortalama puan ve puanlama sayısı her film için hesaplandı"
+  ]
+}
